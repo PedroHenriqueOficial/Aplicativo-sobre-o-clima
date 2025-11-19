@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Clima</string>
+    <string name="nome_cidade">Nome da cidade</string>
+    <string name="previsao">Previsão</string>
+    <string name="relatorio_previsao">Relatório de previsão</string>
+    <string name="name_city">%1$s</string>
+</resources>
